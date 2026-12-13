@@ -1,10 +1,11 @@
-export const categories = ['Plugin', 'Component', 'Class', 'Tooling'] as const;
+export const categories = ['Plugin', 'Component', 'Webapp'] as const;
 
 export type Category = (typeof categories)[number];
 
 export interface Project {
-  /** Repository name, used as the visible title. */
+  /** Display name. */
   name: string;
+  /** Repository URL, or web app URL for Webapp entries. */
   repo: string;
   description: string;
   category: Category;
@@ -66,13 +67,12 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    name: '4d-class-openai',
-    repo: github('4d-class-openai'),
-    description: '4D.HTTPRequest implementation to call an OpenAI API.',
-    category: 'Class',
-    tags: ['ai', 'web'],
-    language: '4D',
-    featured: true,
+    name: '4d-plugin-CLD2',
+    repo: github('4d-plugin-CLD2'),
+    description: 'Detect the language of text with CLD2.',
+    category: 'Plugin',
+    tags: ['language', 'text', 'nlp'],
+    language: 'Python',
   },
   {
     name: '4d-plugin-gd-v3',
@@ -265,60 +265,56 @@ export const projects: Project[] = [
     language: 'HTML',
   },
   {
-    name: '4d-class-sevenzip',
-    repo: github('4d-class-sevenzip'),
-    description: 'Process archives with the 7z program.',
-    category: 'Class',
-    tags: ['files', 'compression'],
-    language: '4D',
+    name: '4D Fix Finder',
+    repo: 'https://miyako.github.io/bugs/',
+    description: 'Check official evidence for 4D fixed bugs by ACI and release.',
+    category: 'Webapp',
+    tags: ['bugs', 'search', 'reference'],
   },
   {
-    name: '4d-class-websocket-client',
-    repo: github('4d-class-websocket-client'),
-    description: 'WebSocket client classes, demonstrated with a Binance ticker stream.',
-    category: 'Class',
-    tags: ['websocket', 'realtime'],
-    language: '4D',
+    name: '4D Forum Tips',
+    repo: 'https://miyako.github.io/4d-forum-insights/tips/?ui=en',
+    description:
+      'Answered questions and tips mined from the 4D forum, by area, with keyword and semantic search.',
+    category: 'Webapp',
+    tags: ['forum', 'search', 'knowledge-base'],
   },
   {
-    name: '4d-class-websocket-server',
-    repo: github('4d-class-websocket-server'),
-    description: 'WebSocket server classes, demonstrated with a chat application.',
-    category: 'Class',
-    tags: ['websocket', 'realtime'],
-    language: '4D',
+    name: 'Schema Orbit',
+    repo: 'https://miyako.github.io/schema-explorer/',
+    description: 'Explore a synthetic 4D commerce schema with an interactive WebGPU renderer.',
+    category: 'Webapp',
+    tags: ['database', 'schema', 'webgpu'],
   },
   {
-    name: '4d-catalog-diagram',
-    repo: github('4d-catalog-diagram'),
-    description: 'Visualise a 4D catalog.',
-    category: 'Tooling',
-    tags: ['database', 'visualization'],
-    language: 'Rust',
+    name: '4D Migration Atlas',
+    repo: 'https://miyako.github.io/migration/',
+    description:
+      'A quick directory of 4D migration changes with concise multilingual summaries and source links.',
+    category: 'Webapp',
+    tags: ['migration', 'reference', 'i18n'],
   },
   {
-    name: '4d-windows-signing',
-    repo: github('4d-windows-signing'),
-    description: 'Shared Windows artifact signing workflows.',
-    category: 'Tooling',
-    tags: ['windows', 'ci', 'code-signing'],
-    language: 'Python',
+    name: '4D Fixed Bugs',
+    repo: 'https://miyako.github.io/4d-fixed-bugs/ja/',
+    description:
+      'Natural-language search for fixed 4D bugs in Japanese, with version, command, and ACI filters.',
+    category: 'Webapp',
+    tags: ['bugs', 'search', 'japanese'],
   },
   {
-    name: 'hash',
-    repo: github('hash'),
-    description: 'Streaming file hashes for 4D.',
-    category: 'Tooling',
-    tags: ['security', 'files', 'hashing'],
-    language: 'Python',
+    name: 'Classic to OOP',
+    repo: 'https://miyako.github.io/4d-classic-to-oop/ja/',
+    description: 'Map 4D classic commands to their OOP and ORDA equivalents.',
+    category: 'Webapp',
+    tags: ['oop', 'reference', 'japanese'],
   },
   {
-    name: 'Text-to-SVG',
-    repo: github('Text-to-SVG'),
-    description: 'Convert font-shaped text to SVG outlines with FreeType and HarfBuzz.',
-    category: 'Tooling',
-    tags: ['fonts', 'svg', 'image'],
-    language: 'Python',
+    name: '4WP Editor',
+    repo: 'https://miyako.github.io/4d-ql/',
+    description: 'Open and edit 4D Write Pro .4wp documents in the browser.',
+    category: 'Webapp',
+    tags: ['write-pro', 'editor'],
   },
 ];
 

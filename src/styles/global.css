@@ -35,10 +35,8 @@
   --badge-plugin-text: #1d4ed8;
   --badge-component-bg: #ecfdf5;
   --badge-component-text: #047857;
-  --badge-class-bg: #f5f3ff;
-  --badge-class-text: #6d28d9;
-  --badge-tooling-bg: #fff7ed;
-  --badge-tooling-text: #c2410c;
+  --badge-webapp-bg: #ecfeff;
+  --badge-webapp-text: #0e7490;
 
   --code-bg: #f6f8fa;
   --code-border: #d8dee4;
@@ -86,10 +84,8 @@
   --badge-plugin-text: #8ec5ff;
   --badge-component-bg: rgba(52, 211, 153, 0.14);
   --badge-component-text: #6ee7b7;
-  --badge-class-bg: rgba(167, 139, 250, 0.16);
-  --badge-class-text: #c4b5fd;
-  --badge-tooling-bg: rgba(251, 146, 60, 0.16);
-  --badge-tooling-text: #fdba74;
+  --badge-webapp-bg: rgba(34, 211, 238, 0.14);
+  --badge-webapp-text: #67e8f9;
 
   --code-bg: #0d1117;
   --code-border: #30363d;
@@ -138,10 +134,8 @@
     --badge-plugin-text: #8ec5ff;
     --badge-component-bg: rgba(52, 211, 153, 0.14);
     --badge-component-text: #6ee7b7;
-    --badge-class-bg: rgba(167, 139, 250, 0.16);
-    --badge-class-text: #c4b5fd;
-    --badge-tooling-bg: rgba(251, 146, 60, 0.16);
-    --badge-tooling-text: #fdba74;
+    --badge-webapp-bg: rgba(34, 211, 238, 0.14);
+    --badge-webapp-text: #67e8f9;
 
     --code-bg: #0d1117;
     --code-border: #30363d;
@@ -608,14 +602,9 @@ h2 {
   --badge-text: var(--badge-component-text);
 }
 
-.badge[data-category="Class"] {
-  --badge-bg: var(--badge-class-bg);
-  --badge-text: var(--badge-class-text);
-}
-
-.badge[data-category="Tooling"] {
-  --badge-bg: var(--badge-tooling-bg);
-  --badge-text: var(--badge-tooling-text);
+.badge[data-category="Webapp"] {
+  --badge-bg: var(--badge-webapp-bg);
+  --badge-text: var(--badge-webapp-text);
 }
 
 .badge-featured {

@@ -11,23 +11,19 @@ import {
 const categoryLabel: Record<Category, string> = {
   Plugin: 'Plugins',
   Component: 'Components',
-  Class: 'Classes',
-  Tooling: 'Tooling',
+  Webapp: 'Webapps',
 };
 ---
 
 <BaseLayout
   title="miyako — 4D projects"
-  description="A working index of 4D plugins, components, classes, and tooling by Keisuke Miyako."
+  description="A working index of 4D plugins, components, and web apps by Keisuke Miyako."
 >
   <section class="hero">
     <div class="container hero-inner">
       <p class="eyebrow">Open source for 4D</p>
       <h1>Tools for the 4D platform</h1>
-      <p class="hero-lead">
-        A working index of plugins, components, classes, and command-line tools by
-        Keisuke Miyako.
-      </p>
+      <p class="hero-lead">Projects by Keisuke Miyako.</p>
       <div class="hero-links">
         <a class="button button-primary" href="#projects">Browse projects</a>
         <a
@@ -46,7 +42,7 @@ const categoryLabel: Record<Category, string> = {
   <section class="projects container" id="projects" aria-labelledby="projects-title">
     <div class="section-head">
       <h2 id="projects-title">Projects</h2>
-      <p class="section-note">Newest work and long-running plugins.</p>
+      <p class="section-note">Plugins, components, and browser tools.</p>
     </div>
 
     <div class="projects-toolbar">

@@ -6,6 +6,7 @@ interface Props {
 }
 
 const { project } = Astro.props;
+const isWebapp = project.category === 'Webapp';
 
 const search = [
   project.name,
@@ -35,7 +36,7 @@ const search = [
       href={project.repo}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label={`${project.name} on GitHub`}
+      aria-label={isWebapp ? `${project.name} web app` : `${project.name} on GitHub`}
     >
       {project.name}
       <svg
@@ -70,9 +71,11 @@ const search = [
         href={project.repo}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label={`${project.name} repository on GitHub`}
+        aria-label={
+          isWebapp ? `${project.name} web app` : `${project.name} repository on GitHub`
+        }
       >
-        Repository
+        {isWebapp ? 'Open app' : 'Repository'}
         <span aria-hidden="true">↗</span>
       </a>
     </div>

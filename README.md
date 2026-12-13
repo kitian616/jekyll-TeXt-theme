@@ -1,6 +1,6 @@
 # miyako projects
 
-A small, searchable front page for my open source 4D projects: plugins, components, classes and tooling.
+A small, searchable front page for my open source 4D projects: plugins, components and web apps.
 
 Built with [Astro](https://astro.build). Code blocks are highlighted at build time by a custom 4D lexer for [Rouge](https://github.com/rouge-ruby/rouge).
 
@@ -38,7 +38,7 @@ Pushes to `master` are built and deployed by `.github/workflows/deploy.yml`. In 
 
 ## Adding a project
 
-Projects live in [`src/data/projects.ts`](src/data/projects.ts). Each entry uses a repository name, description, category (`Plugin`, `Component`, `Class`, `Tooling`), tags, optional `language`, and `featured: true` for the cards that appear first.
+Projects live in [`src/data/projects.ts`](src/data/projects.ts). Each entry uses a display name, repository or app URL, description, category (`Plugin`, `Component`, `Webapp`), tags, optional `language`, and `featured: true` for the cards that appear first.
 
 ## Adding a note
 
