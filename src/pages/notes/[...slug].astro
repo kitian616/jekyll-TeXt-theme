@@ -1,0 +1,45 @@
+---
+import { getCollection, render } from 'astro:content';
+
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { projects } from '../../data/projects';
+
+export async function getStaticPaths() {
+  const notes = await getCollection('notes');
+
+  return notes.map((note) => ({
+    params: { slug: note.id },
+    props: { note },
+  }));
+}
+
+const { note } = Astro.props;
+const { Content } = await render(note);
+const project = projects.find((entry) => entry.note === note.id);
+---
+
+<BaseLayout title={`${note.data.title} — miyako`} description={note.data.description}>
+  <article class="note container">
+    <a class="back-link" href="/#projects">← All projects</a>
+
+    <header class="note-header">
+      {project && <span class="badge" data-category={project.category}>{project.category}</span>}
+      <h1>{note.data.title}</h1>
+      <p class="note-description">{note.data.description}</p>
+      {
+        project && (
+          <div class="note-meta">
+            <code>{project.name}</code>
+            <a href={project.repo} target="_blank" rel="noopener noreferrer">
+              View repository <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        )
+      }
+    </header>
+
+    <div class="prose">
+      <Content />
+    </div>
+  </article>
+</BaseLayout>

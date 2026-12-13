@@ -1,0 +1,80 @@
+---
+import type { Project } from '../data/projects';
+
+interface Props {
+  project: Project;
+}
+
+const { project } = Astro.props;
+
+const search = [
+  project.name,
+  project.description,
+  project.category,
+  project.language ?? '',
+  ...project.tags,
+]
+  .join(' ')
+  .toLowerCase();
+---
+
+<article
+  class="project-card"
+  data-project-card
+  data-category={project.category}
+  data-search={search}
+  data-tags={project.tags.join(' ')}
+>
+  <div class="card-top">
+    <span class="badge" data-category={project.category}>{project.category}</span>
+    {project.featured && <span class="badge badge-featured">Featured</span>}
+  </div>
+
+  <h3 class="card-title">
+    <a
+      href={project.repo}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label={`${project.name} on GitHub`}
+    >
+      {project.name}
+      <svg
+        aria-hidden="true"
+        width="13"
+        height="13"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="M7 17 17 7" />
+        <path d="M7 7h10v10" />
+      </svg>
+    </a>
+  </h3>
+
+  <p class="card-description">{project.description}</p>
+
+  <ul class="card-tags" aria-label="Tags">
+    {project.tags.map((tag) => <li>{tag}</li>)}
+  </ul>
+
+  <div class="card-footer">
+    {project.language && <span class="card-language">{project.language}</span>}
+    <div class="card-links">
+      {project.note && <a class="card-notes" href={`/notes/${project.note}/`}>Notes</a>}
+      <a
+        class="card-repo"
+        href={project.repo}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label={`${project.name} repository on GitHub`}
+      >
+        Repository
+        <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </div>
+</article>

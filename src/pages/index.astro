@@ -1,0 +1,186 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import {
+  categories,
+  projectCountByCategory,
+  projects,
+  type Category,
+} from '../data/projects';
+
+const categoryLabel: Record<Category, string> = {
+  Plugin: 'Plugins',
+  Component: 'Components',
+  Class: 'Classes',
+  Tooling: 'Tooling',
+};
+---
+
+<BaseLayout
+  title="miyako — 4D projects"
+  description="A working index of 4D plugins, components, classes, and tooling by Keisuke Miyako."
+>
+  <section class="hero">
+    <div class="container hero-inner">
+      <p class="eyebrow">Open source for 4D</p>
+      <h1>Tools for the 4D platform</h1>
+      <p class="hero-lead">
+        A working index of plugins, components, classes, and command-line tools by
+        Keisuke Miyako.
+      </p>
+      <div class="hero-links">
+        <a class="button button-primary" href="#projects">Browse projects</a>
+        <a
+          class="button"
+          href="https://github.com/miyako"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects container" id="projects" aria-labelledby="projects-title">
+    <div class="section-head">
+      <h2 id="projects-title">Projects</h2>
+      <p class="section-note">Newest work and long-running plugins.</p>
+    </div>
+
+    <div class="projects-toolbar">
+      <div class="search-field">
+        <svg
+          aria-hidden="true"
+          width="18"
+          height="18"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <circle cx="11" cy="11" r="7" />
+          <path d="m20 20-3.5-3.5" />
+        </svg>
+        <label class="sr-only" for="project-search">Search projects</label>
+        <input
+          id="project-search"
+          type="search"
+          placeholder="Search projects, tags, languages…"
+          autocomplete="off"
+          data-project-search
+        />
+      </div>
+
+      <div class="filters" role="group" aria-label="Filter by category">
+        <button type="button" class="filter" data-category-filter="all" aria-pressed="true">
+          All <span>{projects.length}</span>
+        </button>
+        {
+          categories.map((category) => (
+            <button
+              type="button"
+              class="filter"
+              data-category-filter={category}
+              aria-pressed="false"
+            >
+              {categoryLabel[category]} <span>{projectCountByCategory[category]}</span>
+            </button>
+          ))
+        }
+      </div>
+    </div>
+
+    <p class="result-count" data-result-count aria-live="polite">
+      {projects.length} projects
+    </p>
+
+    <div class="project-grid" data-project-grid>
+      {projects.map((project) => <ProjectCard project={project} />)}
+    </div>
+
+    <div class="empty-state" data-empty-state hidden>
+      <p>No projects match your filters.</p>
+      <button type="button" class="button" data-clear-filters>Clear filters</button>
+    </div>
+  </section>
+
+  <script is:inline>
+    (() => {
+      const input = document.querySelector('[data-project-search]');
+      const cards = Array.from(document.querySelectorAll('[data-project-card]'));
+      const filters = Array.from(document.querySelectorAll('[data-category-filter]'));
+      const count = document.querySelector('[data-result-count]');
+      const empty = document.querySelector('[data-empty-state]');
+      const clear = document.querySelector('[data-clear-filters]');
+
+      if (!input || cards.length === 0) return;
+
+      let category = 'all';
+
+      const update = () => {
+        const terms = input.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+        let visible = 0;
+
+        cards.forEach((card) => {
+          const haystack = card.dataset.search || '';
+          const matchesText = terms.every((term) => haystack.includes(term));
+          const matchesCategory = category === 'all' || card.dataset.category === category;
+          const show = matchesText && matchesCategory;
+          card.hidden = !show;
+          if (show) visible += 1;
+        });
+
+        if (count) {
+          count.textContent =
+            visible === cards.length
+              ? cards.length + ' projects'
+              : visible + ' of ' + cards.length + ' projects';
+        }
+
+        if (empty) empty.hidden = visible !== 0;
+
+        filters.forEach((button) => {
+          button.setAttribute(
+            'aria-pressed',
+            String(button.dataset.categoryFilter === category),
+          );
+        });
+      };
+
+      filters.forEach((button) => {
+        button.addEventListener('click', () => {
+          category = button.dataset.categoryFilter || 'all';
+          update();
+        });
+      });
+
+      input.addEventListener('input', update);
+
+      clear?.addEventListener('click', () => {
+        input.value = '';
+        category = 'all';
+        update();
+        input.focus();
+      });
+
+      document.addEventListener('keydown', (event) => {
+        const tag = document.activeElement?.tagName;
+        const typing = tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT';
+
+        if (event.key === '/' && !typing) {
+          event.preventDefault();
+          input.focus();
+        }
+
+        if (event.key === 'Escape' && document.activeElement === input) {
+          input.value = '';
+          update();
+        }
+      });
+    })();
+  </script>
+</BaseLayout>
