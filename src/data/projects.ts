@@ -109,6 +109,14 @@ export const projects: Project[] = [
     language: 'C',
   },
   {
+    name: '4d-plugin-pdf-metadata',
+    repo: github('4d-plugin-pdf-metadata'),
+    description: 'Read PDF metadata, permissions, encryption and page count from 4D with PDFio.',
+    category: 'Plugin',
+    tags: ['pdf', 'metadata', 'pdfio'],
+    language: 'C++',
+  },
+  {
     name: '4d-plugin-speech-synthesizer',
     repo: github('4d-plugin-speech-synthesizer'),
     description: 'Text-to-speech from 4D with the native speech synthesizer on macOS and Windows.',
