@@ -60,6 +60,14 @@ export const projects: Project[] = [
     language: 'C',
   },
   {
+    name: '4d-plugin-speech-synthesizer',
+    repo: github('4d-plugin-speech-synthesizer'),
+    description: 'Text-to-speech from 4D with the native speech synthesizer on macOS and Windows.',
+    category: 'Plugin',
+    tags: ['speech', 'tts', 'audio'],
+    language: 'C++',
+  },
+  {
     name: '4d-plugin-splitter',
     repo: github('4d-plugin-splitter'),
     description:
