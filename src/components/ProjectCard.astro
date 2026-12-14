@@ -13,7 +13,6 @@ const search = [
   project.description,
   project.category,
   project.language ?? '',
-  project.windowsSigned ? 'signed windows' : '',
   ...project.tags,
 ]
   .join(' ')
@@ -30,20 +29,6 @@ const search = [
   <div class="card-top">
     <span class="badge" data-category={project.category}>{project.category}</span>
     {project.featured && <span class="badge badge-featured">Featured</span>}
-    {
-      project.windowsSigned && (
-        <a
-          class="badge badge-signed"
-          href={`${project.repo}/releases/tag/${project.windowsSigned}`}
-          target="_blank"
-          rel="noopener noreferrer"
-          title={`Windows binaries code-signed since ${project.windowsSigned}`}
-          aria-label={`Windows binaries code-signed since ${project.windowsSigned}`}
-        >
-          Signed
-        </a>
-      )
-    }
   </div>
 
   <h3 class="card-title">
