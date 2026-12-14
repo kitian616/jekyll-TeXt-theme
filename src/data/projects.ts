@@ -93,6 +93,14 @@ export const projects: Project[] = [
     language: 'C++',
   },
   {
+    name: '4d-plugin-io',
+    repo: github('4d-plugin-io'),
+    description: 'Byte-level file I/O from 4D: fopen, fread, fwrite and seek on BLOBs, replacing the deprecated Pack commands.',
+    category: 'Plugin',
+    tags: ['file', 'io', 'blob'],
+    language: 'C++',
+  },
+  {
     name: '4d-plugin-midi',
     repo: github('4d-plugin-midi'),
     description: 'Play MIDI files from 4D with a bundled TiMidity++ player.',
