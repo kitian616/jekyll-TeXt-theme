@@ -20,31 +20,31 @@ const github = (name: string) => `https://github.com/miyako/${name}`;
 
 export const projects: Project[] = [
   {
-    name: '4d-plugin-base64',
+    name: 'Base64',
     repo: github('4d-plugin-base64'),
     description: 'Convert BLOBs to text as hex or Base64 from 4D.',
     category: 'Plugin',
-    tags: ['base64', 'hex', 'encoding'],
+    tags: ['base64', 'hex'],
     language: 'C',
   },
   {
-    name: '4d-plugin-CLD2',
+    name: 'CLD2',
     repo: github('4d-plugin-CLD2'),
     description: 'Detect the language of text with CLD2.',
     category: 'Plugin',
-    tags: ['language', 'text', 'nlp'],
+    tags: ['language', 'text'],
     language: 'Python',
   },
   {
-    name: '4d-plugin-curl-v3',
+    name: 'cURL',
     repo: github('4d-plugin-curl-v3'),
     description: 'Generic network client based on libcurl: HTTP, FTP, SMTP, IMAP and more from 4D.',
     category: 'Plugin',
-    tags: ['network', 'http', 'curl'],
+    tags: ['network', 'http', 'ftp', 'curl'],
     language: 'C',
   },
   {
-    name: '4d-plugin-extract',
+    name: 'Extract',
     repo: github('4d-plugin-extract'),
     description:
       'Extract text from Office, PDF, mail, HTML and Markdown documents and split it into token-exact chunks for embeddings.',
@@ -53,7 +53,7 @@ export const projects: Project[] = [
     language: 'C++',
   },
   {
-    name: '4d-plugin-factur-x-QPDF',
+    name: 'Factur-X QPDF',
     repo: github('4d-plugin-factur-x-QPDF'),
     description: 'Embed Factur-X / ZUGFeRD invoice XML and attachments into PDF/A-3 documents with qpdf.',
     category: 'Plugin',
@@ -61,7 +61,7 @@ export const projects: Project[] = [
     language: 'C++',
   },
   {
-    name: '4d-plugin-gs',
+    name: 'GS',
     repo: github('4d-plugin-gs'),
     description: 'Ghostscript from 4D: render, convert and process PDF and PostScript.',
     category: 'Plugin',
@@ -69,7 +69,7 @@ export const projects: Project[] = [
     language: 'C++',
   },
   {
-    name: '4d-plugin-haru',
+    name: 'Haru',
     repo: github('4d-plugin-haru'),
     description: 'Generate PDF documents from 4D with libharu.',
     category: 'Plugin',
@@ -77,15 +77,15 @@ export const projects: Project[] = [
     language: 'C++',
   },
   {
-    name: '4d-plugin-HTML2MD',
+    name: 'HTML to MD',
     repo: github('4d-plugin-HTML2MD'),
     description: 'Convert HTML to Markdown from 4D.',
     category: 'Plugin',
-    tags: ['html', 'markdown', 'conversion'],
+    tags: ['html', 'markdown'],
     language: 'C',
   },
   {
-    name: '4d-plugin-imagemagick-v2',
+    name: 'ImageMagick',
     repo: github('4d-plugin-imagemagick-v2'),
     description: 'Read, convert, transform and write images from 4D with ImageMagick 7.',
     category: 'Plugin',
@@ -93,15 +93,15 @@ export const projects: Project[] = [
     language: 'C++',
   },
   {
-    name: '4d-plugin-io',
+    name: 'IO',
     repo: github('4d-plugin-io'),
     description: 'Byte-level file I/O from 4D: fopen, fread, fwrite and seek on BLOBs, replacing the deprecated Pack commands.',
     category: 'Plugin',
-    tags: ['file', 'io', 'blob'],
+    tags: ['file', 'io'],
     language: 'C++',
   },
   {
-    name: '4d-plugin-midi',
+    name: 'MIDI',
     repo: github('4d-plugin-midi'),
     description: 'Play MIDI files from 4D with a bundled TiMidity++ player.',
     category: 'Plugin',
@@ -109,7 +109,7 @@ export const projects: Project[] = [
     language: 'C++',
   },
   {
-    name: '4d-plugin-OTP',
+    name: 'OTP',
     repo: github('4d-plugin-OTP'),
     description: 'One-time passwords (HOTP and TOTP) for 4D.',
     category: 'Plugin',
@@ -117,7 +117,7 @@ export const projects: Project[] = [
     language: 'C',
   },
   {
-    name: '4d-plugin-pdf-metadata',
+    name: 'PDF Metadata',
     repo: github('4d-plugin-pdf-metadata'),
     description: 'Read PDF metadata, permissions, encryption and page count from 4D with PDFio.',
     category: 'Plugin',
@@ -125,7 +125,7 @@ export const projects: Project[] = [
     language: 'C++',
   },
   {
-    name: '4d-plugin-speech-synthesizer',
+    name: 'Speech Synthesizer',
     repo: github('4d-plugin-speech-synthesizer'),
     description: 'Text-to-speech from 4D with the native speech synthesizer on macOS and Windows.',
     category: 'Plugin',
@@ -133,7 +133,7 @@ export const projects: Project[] = [
     language: 'C++',
   },
   {
-    name: '4d-plugin-splitter',
+    name: 'Splitter',
     repo: github('4d-plugin-splitter'),
     description:
       'Native text splitting for 4D: literal separators, bounded ICU regular expressions and grapheme clusters.',
@@ -142,7 +142,7 @@ export const projects: Project[] = [
     language: 'C++',
   },
   {
-    name: '4d-plugin-svg-converter',
+    name: 'SVG Converter',
     repo: github('4d-plugin-svg-converter'),
     description: 'Convert SVG to PDF, PNG and other formats from 4D with librsvg.',
     category: 'Plugin',
@@ -150,7 +150,7 @@ export const projects: Project[] = [
     language: 'C++',
   },
   {
-    name: '4d-plugin-svg-converter-light',
+    name: 'SVG Converter Light',
     repo: github('4d-plugin-svg-converter-light'),
     description: 'Convert SVG to PDF and images from 4D with cairo.',
     category: 'Plugin',
@@ -158,7 +158,7 @@ export const projects: Project[] = [
     language: 'C++',
   },
   {
-    name: '4d-plugin-unicode-normalize',
+    name: 'Unicode Normalize',
     repo: github('4d-plugin-unicode-normalize'),
     description: 'Unicode normalization (NFC, NFD, NFKC, NFKD) for 4D text.',
     category: 'Plugin',
@@ -166,7 +166,7 @@ export const projects: Project[] = [
     language: 'C',
   },
   {
-    name: '4d-plugin-vosk',
+    name: 'Vosk',
     repo: github('4d-plugin-vosk'),
     description: 'Offline speech recognition with Vosk from 4D.',
     category: 'Plugin',
@@ -174,13 +174,21 @@ export const projects: Project[] = [
     language: 'C++',
   },
   {
-    name: '4d-plugin-4D-for-OCI',
+    name: '4D for OCI',
     repo: github('4d-plugin-4D-for-OCI'),
     description: '4D for OCI clone',
     category: 'Plugin',
-    tags: ['for', 'oci'],
+    tags: ['oci'],
     language: 'C',
   },
+  {
+    name: 'XSLT',
+    repo: github('4d-plugin-xslt-v2'),
+    description: 'XSLT based on libxml',
+    category: 'Plugin',
+    tags: ['xml', 'xslt'],
+    language: 'C',
+  },  
   {
     name: 'docling-4d',
     repo: github('docling-4d'),
