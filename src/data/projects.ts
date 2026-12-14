@@ -94,6 +94,14 @@ export const projects: Project[] = [
     language: 'C',
   },
   {
+    name: 'Uuid',
+    repo: github('UUID'),
+    description: 'UUID with Go',
+    category: 'Component',
+    tags: ['4d-class'],
+    language: '4D',
+  },
+  {
     name: '4D Fix Finder',
     repo: 'https://miyako.github.io/bugs/',
     description: 'Check official evidence for 4D fixed bugs by ACI and release.',
