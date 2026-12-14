@@ -44,6 +44,14 @@ export const projects: Project[] = [
     language: 'C',
   },
   {
+    name: '4d-plugin-factur-x-QPDF',
+    repo: github('4d-plugin-factur-x-QPDF'),
+    description: 'Embed Factur-X / ZUGFeRD invoice XML and attachments into PDF/A-3 documents with qpdf.',
+    category: 'Plugin',
+    tags: ['pdf', 'invoice', 'factur-x'],
+    language: 'C++',
+  },
+  {
     name: '4d-plugin-HTML2MD',
     repo: github('4d-plugin-HTML2MD'),
     description: 'Convert HTML to Markdown from 4D.',
