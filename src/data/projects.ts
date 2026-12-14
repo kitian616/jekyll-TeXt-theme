@@ -190,7 +190,7 @@ export const projects: Project[] = [
     language: 'C',
   },  
   {
-    name: 'docling-4d',
+    name: 'Docling 4D',
     repo: github('docling-4d'),
     description:
       'Offline component that converts PDF, Office, HTML, Markdown, images and audio to Markdown, JSON, RAG chunks or DCLX via docling.rs.',
@@ -207,7 +207,7 @@ export const projects: Project[] = [
     language: 'Rust',
   },
   {
-    name: 'Llama Cpp',
+    name: 'Llama.cpp',
     repo: github('llama-cpp'),
     description:
       'llama.cpp is an open-source C/C++ library and CLI tool for running large language models (LLMs) locally on consumer hardware. This component provides a class-based generic API with callback functions to use llama.cpp from 4D.',
@@ -216,7 +216,7 @@ export const projects: Project[] = [
     language: 'C',
   },
   {
-    name: 'Uuid',
+    name: 'UUID',
     repo: github('UUID'),
     description: 'UUID with Go',
     category: 'Component',
@@ -224,7 +224,7 @@ export const projects: Project[] = [
     language: '4D',
   },
   {
-    name: 'Carddav',
+    name: 'CardDAV',
     repo: github('CardDAV'),
     description: 'CardDAV contact integration for 4D, powered by a bundled Go executable',
     category: 'Component',
@@ -232,7 +232,7 @@ export const projects: Project[] = [
     language: 'Python',
   },
   {
-    name: 'Draftemail',
+    name: 'DraftEmail',
     repo: github('DraftEmail'),
     description: 'TODO: describe Draftemail.',
     category: 'Component',
@@ -255,7 +255,7 @@ export const projects: Project[] = [
     tags: ['forum', 'search', 'knowledge-base'],
   },
   {
-    name: 'Schema Orbit',
+    name: '4D Schema Explorer',
     repo: 'https://miyako.github.io/schema-explorer/',
     description: 'Explore a synthetic 4D commerce schema with an interactive WebGPU renderer.',
     category: 'Webapp',
@@ -278,14 +278,14 @@ export const projects: Project[] = [
     tags: ['bugs', 'search'],
   },
   {
-    name: 'Classic to OOP',
+    name: '4D Classic to OOP',
     repo: 'https://miyako.github.io/4d-classic-to-oop/ja/',
     description: 'Map 4D classic commands to their OOP and ORDA equivalents.',
     category: 'Webapp',
     tags: ['oop', 'reference'],
   },
   {
-    name: '4WP Editor',
+    name: '4D Write Pro Editor',
     repo: 'https://miyako.github.io/4d-ql/',
     description: 'Open and edit 4D Write Pro .4wp documents in the browser.',
     category: 'Webapp',
