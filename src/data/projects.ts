@@ -60,6 +60,15 @@ export const projects: Project[] = [
     language: 'C',
   },
   {
+    name: '4d-plugin-splitter',
+    repo: github('4d-plugin-splitter'),
+    description:
+      'Native text splitting for 4D: literal separators, bounded ICU regular expressions and grapheme clusters.',
+    category: 'Plugin',
+    tags: ['text', 'split', 'icu'],
+    language: 'C++',
+  },
+  {
     name: '4d-plugin-unicode-normalize',
     repo: github('4d-plugin-unicode-normalize'),
     description: 'Unicode normalization (NFC, NFD, NFKC, NFKD) for 4D text.',
