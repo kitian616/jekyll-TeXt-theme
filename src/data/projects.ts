@@ -216,6 +216,14 @@ export const projects: Project[] = [
     language: 'Python',
   },
   {
+    name: 'Draftemail',
+    repo: github('DraftEmail'),
+    description: 'TODO: describe Draftemail.',
+    category: 'Component',
+    tags: ['draftemail'],
+    language: 'Python',
+  },
+  {
     name: '4D Fix Finder',
     repo: 'https://miyako.github.io/bugs/',
     description: 'Check official evidence for 4D fixed bugs by ACI and release.',
