@@ -20,6 +20,14 @@ const github = (name: string) => `https://github.com/miyako/${name}`;
 
 export const projects: Project[] = [
   {
+    name: '4d-plugin-base64',
+    repo: github('4d-plugin-base64'),
+    description: 'Convert BLOBs to text as hex or Base64 from 4D.',
+    category: 'Plugin',
+    tags: ['base64', 'hex', 'encoding'],
+    language: 'C',
+  },
+  {
     name: '4d-plugin-CLD2',
     repo: github('4d-plugin-CLD2'),
     description: 'Detect the language of text with CLD2.',
@@ -41,6 +49,14 @@ export const projects: Project[] = [
     description: 'Convert HTML to Markdown from 4D.',
     category: 'Plugin',
     tags: ['html', 'markdown', 'conversion'],
+    language: 'C',
+  },
+  {
+    name: '4d-plugin-OTP',
+    repo: github('4d-plugin-OTP'),
+    description: 'One-time passwords (HOTP and TOTP) for 4D.',
+    category: 'Plugin',
+    tags: ['otp', 'totp', 'hotp'],
     language: 'C',
   },
   {
