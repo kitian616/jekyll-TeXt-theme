@@ -234,7 +234,7 @@ export const projects: Project[] = [
   {
     name: 'DraftEmail',
     repo: github('DraftEmail'),
-    description: 'TODO: describe Draftemail.',
+    description: 'Interactive plain-text email composition with attachments using Apple Mail and Windows Simple MAPI',
     category: 'Component',
     tags: ['draftemail'],
     language: 'Python',
