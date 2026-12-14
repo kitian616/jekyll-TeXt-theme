@@ -208,6 +208,14 @@ export const projects: Project[] = [
     language: '4D',
   },
   {
+    name: 'Carddav',
+    repo: github('CardDAV'),
+    description: 'CardDAV contact integration for 4D, powered by a bundled Go executable',
+    category: 'Component',
+    tags: ['carddav'],
+    language: 'Python',
+  },
+  {
     name: '4D Fix Finder',
     repo: 'https://miyako.github.io/bugs/',
     description: 'Check official evidence for 4D fixed bugs by ACI and release.',
