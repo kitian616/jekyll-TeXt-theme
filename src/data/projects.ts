@@ -68,6 +68,14 @@ export const projects: Project[] = [
     language: 'C',
   },
   {
+    name: '4d-plugin-vosk',
+    repo: github('4d-plugin-vosk'),
+    description: 'Offline speech recognition with Vosk from 4D.',
+    category: 'Plugin',
+    tags: ['speech', 'recognition', 'vosk'],
+    language: 'C++',
+  },
+  {
     name: 'docling-4d',
     repo: github('docling-4d'),
     description:
