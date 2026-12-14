@@ -126,6 +126,14 @@ export const projects: Project[] = [
     language: 'C++',
   },
   {
+    name: '4d-plugin-svg-converter',
+    repo: github('4d-plugin-svg-converter'),
+    description: 'Convert SVG to PDF, PNG and other formats from 4D with librsvg.',
+    category: 'Plugin',
+    tags: ['svg', 'pdf', 'librsvg'],
+    language: 'C++',
+  },
+  {
     name: '4d-plugin-svg-converter-light',
     repo: github('4d-plugin-svg-converter-light'),
     description: 'Convert SVG to PDF and images from 4D with cairo.',
