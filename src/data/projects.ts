@@ -44,6 +44,14 @@ export const projects: Project[] = [
     language: 'C',
   },
   {
+    name: '4d-plugin-unicode-normalize',
+    repo: github('4d-plugin-unicode-normalize'),
+    description: 'Unicode normalization (NFC, NFD, NFKC, NFKD) for 4D text.',
+    category: 'Plugin',
+    tags: ['unicode', 'text', 'normalization'],
+    language: 'C',
+  },
+  {
     name: 'docling-4d',
     repo: github('docling-4d'),
     description:
