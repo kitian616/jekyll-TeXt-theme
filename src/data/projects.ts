@@ -36,6 +36,14 @@ export const projects: Project[] = [
     language: 'C',
   },
   {
+    name: '4d-plugin-HTML2MD',
+    repo: github('4d-plugin-HTML2MD'),
+    description: 'Convert HTML to Markdown from 4D.',
+    category: 'Plugin',
+    tags: ['html', 'markdown', 'conversion'],
+    language: 'C',
+  },
+  {
     name: 'docling-4d',
     repo: github('docling-4d'),
     description:
