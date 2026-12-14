@@ -69,6 +69,15 @@ export const projects: Project[] = [
     language: 'Rust',
   },
   {
+    name: 'Llama Cpp',
+    repo: github('llama-cpp'),
+    description:
+      'llama.cpp is an open-source C/C++ library and CLI tool for running large language models (LLMs) locally on consumer hardware. This component provides a class-based generic API with callback functions to use llama.cpp from 4D.',
+    category: 'Component',
+    tags: ['4d-llm', 'llama-cpp'],
+    language: 'C',
+  },
+  {
     name: '4D Fix Finder',
     repo: 'https://miyako.github.io/bugs/',
     description: 'Check official evidence for 4D fixed bugs by ACI and release.',
