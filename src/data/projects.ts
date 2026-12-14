@@ -208,15 +208,6 @@ export const projects: Project[] = [
     language: '4D',
   },
   {
-    name: 'DraftEmail',
-    repo: github('DraftEmail'),
-    description:
-      'Prepare an editable plain-text email with local invoice, quote or delivery-note attachments and hand it off to the desktop mail client (Apple Mail or Simple MAPI) for review and sending. CLI-backed 4D component with an Authenticode-signed Windows executable.',
-    category: 'Component',
-    tags: ['email', 'mapi', 'apple-mail'],
-    language: 'C++',
-  },
-  {
     name: '4D Fix Finder',
     repo: 'https://miyako.github.io/bugs/',
     description: 'Check official evidence for 4D fixed bugs by ACI and release.',
