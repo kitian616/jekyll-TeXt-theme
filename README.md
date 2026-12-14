@@ -40,6 +40,8 @@ Pushes to `master` are built and deployed by `.github/workflows/deploy.yml`. In 
 
 Projects live in [`src/data/projects.ts`](src/data/projects.ts). Each entry uses a display name, repository or app URL, description, category (`Plugin`, `Component`, `Webapp`), tags, optional `language`, and `featured: true` for the cards that appear first.
 
+Plugins whose Windows binaries are code-signed carry `windowsSigned: '<release tag>'`; the card then shows a **Signed** badge linking to that release (the first signed one; it need not move with later releases). Set it only once that release's Windows `.4DX` (and any `.exe`/`.dll`) has been verified as signed. The fleet signing rollout in `miyako/4d-windows-signing` (`docs/fleet-rollout.md`) adds entries as each plugin ships its first signed release.
+
 ## Adding a note
 
 Notes are Markdown files in `src/content/notes/`. Front matter:

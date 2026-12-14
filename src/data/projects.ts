@@ -14,6 +14,11 @@ export interface Project {
   /** Slug of a matching file in src/content/notes. */
   note?: string;
   featured?: boolean;
+  /**
+   * Release tag whose Windows binaries (.4DX, and any .exe/.dll the plugin ships)
+   * are Authenticode-signed and verified. Set it only after checking that release.
+   */
+  windowsSigned?: string;
 }
 
 const github = (name: string) => `https://github.com/miyako/${name}`;
@@ -26,6 +31,16 @@ export const projects: Project[] = [
     category: 'Plugin',
     tags: ['language', 'text', 'nlp'],
     language: 'Python',
+    windowsSigned: 'v1.0.6',
+  },
+  {
+    name: '4d-plugin-curl-v3',
+    repo: github('4d-plugin-curl-v3'),
+    description: 'Generic network client based on libcurl: HTTP, FTP, SMTP, IMAP and more from 4D.',
+    category: 'Plugin',
+    tags: ['network', 'http', 'curl'],
+    language: 'C',
+    windowsSigned: 'v4.9.14',
   },
   {
     name: 'docling-4d',

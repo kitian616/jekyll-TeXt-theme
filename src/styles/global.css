@@ -607,6 +607,16 @@ h2 {
   --badge-text: var(--badge-webapp-text);
 }
 
+.badge-signed {
+  --badge-bg: var(--badge-component-bg);
+  --badge-text: var(--badge-component-text);
+  text-decoration: none;
+}
+
+.badge-signed:hover {
+  text-decoration: underline;
+}
+
 .badge-featured {
   background: var(--accent-soft);
   color: var(--accent);
