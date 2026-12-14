@@ -174,6 +174,14 @@ export const projects: Project[] = [
     language: 'C++',
   },
   {
+    name: '4d-plugin-4D-for-OCI',
+    repo: github('4d-plugin-4D-for-OCI'),
+    description: '4D for OCI clone',
+    category: 'Plugin',
+    tags: ['for', 'oci'],
+    language: 'C',
+  },
+  {
     name: 'docling-4d',
     repo: github('docling-4d'),
     description:
