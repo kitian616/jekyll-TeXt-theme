@@ -359,6 +359,15 @@ export const projects: Project[] = [
     language: 'Python',
   },
   {
+    name: 'Tabularis 4D',
+    repo: github('tabularis-4d'),
+    description:
+      'Tabularis database driver for 4D, with a component that serves the catalog, browsing and row editing through ORDA alongside the 4D SQL server.',
+    category: 'Component',
+    tags: ['database', 'sql', 'orda'],
+    language: 'Go',
+  },
+  {
     name: '4D Fix Finder',
     repo: 'https://miyako.github.io/bugs/',
     description: 'Check official evidence for 4D fixed bugs by ACI and release.',
