@@ -326,6 +326,15 @@ export const projects: Project[] = [
     language: 'C++',
   },
   {
+    name: 'Openapi',
+    repo: github('OpenAPI'),
+    description:
+      'Native OpenAPI 3.1 specification generator and Scalar UI documentation server with a 4D component',
+    category: 'Component',
+    tags: ['openapi'],
+    language: 'Python',
+  },
+  {
     name: '4D Fix Finder',
     repo: 'https://miyako.github.io/bugs/',
     description: 'Check official evidence for 4D fixed bugs by ACI and release.',
