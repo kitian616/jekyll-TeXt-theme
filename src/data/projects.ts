@@ -340,7 +340,7 @@ export const projects: Project[] = [
     description: 'Native transparent image overlays for 4D on macOS and Windows',
     category: 'Component',
     tags: ['overlay'],
-    language: 'Python',
+    language: 'C++',
   },
   {
     name: '4D Fix Finder',
