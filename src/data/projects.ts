@@ -210,7 +210,7 @@ export const projects: Project[] = [
     name: 'Llama.cpp',
     repo: github('llama-cpp'),
     description:
-      'llama.cpp is an open-source C/C++ library and CLI tool for running large language models (LLMs) locally on consumer hardware. This component provides a class-based generic API with callback functions to use llama.cpp from 4D.',
+      'Llama.cpp is an open-source C/C++ library and CLI tool for running large language models (LLMs) locally on consumer hardware.',
     category: 'Component',
     tags: ['4d-llm', 'llama-cpp'],
     language: 'C',
