@@ -241,7 +241,7 @@ export const projects: Project[] = [
     language: 'Go',
   },
   {
-    name: 'DraftEmail',
+    name: 'Draft Email',
     repo: github('DraftEmail'),
     description: 'Interactive plain-text email composition with attachments using Apple Mail and Windows Simple MAPI',
     category: 'Component',
@@ -257,7 +257,7 @@ export const projects: Project[] = [
     language: 'C++',
   },
   {
-    name: 'DateTime',
+    name: 'Date Time',
     repo: github('DateTime'),
     description: 'Strict RFC 3339 instant to IANA time zone conversion, single or batched, powered by a bundled C++ executable with statically linked ICU',
     category: 'Component',
@@ -318,7 +318,7 @@ export const projects: Project[] = [
     language: 'Python',
   },
   {
-    name: 'SerialPort',
+    name: 'Serial Port',
     repo: github('SerialPort'),
     description: 'Asynchronous multi-port serial communication for 4D using a CLI-backed component',
     category: 'Component',
@@ -343,7 +343,7 @@ export const projects: Project[] = [
     language: 'C++',
   },
   {
-    name: 'DisplayScale',
+    name: 'Display Scale',
     repo: github('DisplayScale'),
     description: 'Read the effective per-monitor display scaling on Windows and macOS from 4D, via a bundled C++ CLI.',
     category: 'Component',
