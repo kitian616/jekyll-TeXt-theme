@@ -284,6 +284,15 @@ export const projects: Project[] = [
     language: 'Python',
   },
   {
+    name: 'Openid',
+    repo: github('openid'),
+    description:
+      '4D component wrapping oidc-cli for asynchronous desktop OpenID Connect authentication',
+    category: 'Component',
+    tags: ['openid'],
+    language: 'Python',
+  },
+  {
     name: '4D Fix Finder',
     repo: 'https://miyako.github.io/bugs/',
     description: 'Check official evidence for 4D fixed bugs by ACI and release.',
