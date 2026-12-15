@@ -249,6 +249,14 @@ export const projects: Project[] = [
     language: 'Python',
   },
   {
+    name: 'CMYK',
+    repo: github('CMYK'),
+    description: 'ICC-managed RGB/CMYK image conversion for JPEG, PNG and TIFF with Little CMS, powered by a bundled C++ executable',
+    category: 'Component',
+    tags: ['image', 'color', 'icc', 'cmyk'],
+    language: 'C++',
+  },
+  {
     name: 'Text-to-SVG',
     repo: github('Text-to-SVG'),
     description:
