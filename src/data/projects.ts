@@ -257,6 +257,14 @@ export const projects: Project[] = [
     language: 'C++',
   },
   {
+    name: 'DateTime',
+    repo: github('DateTime'),
+    description: 'Strict RFC 3339 instant to IANA time zone conversion, single or batched, powered by a bundled C++ executable with statically linked ICU',
+    category: 'Component',
+    tags: ['date', 'time', 'timezone', 'icu'],
+    language: 'C++',
+  },
+  {
     name: 'Text-to-SVG',
     repo: github('Text-to-SVG'),
     description:
