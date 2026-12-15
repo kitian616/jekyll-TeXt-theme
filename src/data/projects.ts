@@ -264,6 +264,13 @@ export const projects: Project[] = [
     category: 'Component',
     tags: ['hl7', 'mllp', 'healthcare'],
     language: 'Go',
+    name: 'Spooler Monitor',
+    repo: github('spooler-monitor'),
+    description:
+      'Read local printer queue status and explicitly pause or resume queue processing on macOS (CUPS) and Windows (Winspool) from 4D.',
+    category: 'Component',
+    tags: ['printing', 'spooler', 'cups'],
+    language: 'C++',
   },
   {
     name: '4D Fix Finder',
