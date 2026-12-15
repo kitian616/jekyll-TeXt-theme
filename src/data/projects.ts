@@ -310,6 +310,14 @@ export const projects: Project[] = [
     language: 'C++',
   },
   {
+    name: 'Dashboard',
+    repo: github('dashboard'),
+    description: 'Read-only web dashboard for 4D 21 LTS applications, powered by a Go CLI',
+    category: 'Component',
+    tags: ['dashboard'],
+    language: 'Python',
+  },
+  {
     name: '4D Fix Finder',
     repo: 'https://miyako.github.io/bugs/',
     description: 'Check official evidence for 4D fixed bugs by ACI and release.',
