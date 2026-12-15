@@ -207,6 +207,15 @@ export const projects: Project[] = [
     language: 'Rust',
   },
   {
+    name: 'Hash',
+    repo: github('hash'),
+    description:
+      'Streaming SHA-256 file hashes for 4D through a bundled, signed Go helper; file contents never pass through 4D memory.',
+    category: 'Component',
+    tags: ['sha-256', 'hash'],
+    language: 'Go',
+  },
+  {
     name: 'Llama.cpp',
     repo: github('llama-cpp'),
     description:
