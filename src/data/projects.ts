@@ -302,6 +302,14 @@ export const projects: Project[] = [
     language: 'Python',
   },
   {
+    name: 'Serialport',
+    repo: github('SerialPort'),
+    description: 'Asynchronous multi-port serial communication for 4D using a CLI-backed component',
+    category: 'Component',
+    tags: ['serialport'],
+    language: 'Python',
+  },
+  {
     name: '4D Fix Finder',
     repo: 'https://miyako.github.io/bugs/',
     description: 'Check official evidence for 4D fixed bugs by ACI and release.',
