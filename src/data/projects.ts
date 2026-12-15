@@ -265,7 +265,7 @@ export const projects: Project[] = [
     language: 'C++',
   },
   {
-    name: 'Text-to-SVG',
+    name: 'Text to SVG',
     repo: github('Text-to-SVG'),
     description:
       'Convert text in a TrueType/OpenType font to standalone SVG outline paths, shaped with HarfBuzz and FreeType.',
