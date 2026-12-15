@@ -302,12 +302,12 @@ export const projects: Project[] = [
     language: 'Python',
   },
   {
-    name: 'Serialport',
+    name: 'SerialPort',
     repo: github('SerialPort'),
     description: 'Asynchronous multi-port serial communication for 4D using a CLI-backed component',
     category: 'Component',
-    tags: ['serialport'],
-    language: 'Python',
+    tags: ['serial-port', 'rs-232'],
+    language: 'C++',
   },
   {
     name: '4D Fix Finder',
