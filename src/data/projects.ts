@@ -343,6 +343,14 @@ export const projects: Project[] = [
     language: 'C++',
   },
   {
+    name: 'DisplayScale',
+    repo: github('DisplayScale'),
+    description: 'Read the effective per-monitor display scaling on Windows and macOS from 4D, via a bundled C++ CLI.',
+    category: 'Component',
+    tags: ['display', 'dpi', 'scaling'],
+    language: 'C++',
+  },
+  {
     name: '4D Fix Finder',
     repo: 'https://miyako.github.io/bugs/',
     description: 'Check official evidence for 4D fixed bugs by ACI and release.',
