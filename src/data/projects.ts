@@ -326,13 +326,13 @@ export const projects: Project[] = [
     language: 'C++',
   },
   {
-    name: 'Openapi',
+    name: 'OpenAPI',
     repo: github('OpenAPI'),
     description:
-      'Native OpenAPI 3.1 specification generator and Scalar UI documentation server with a 4D component',
+      'OpenAPI 3.1 generator, validator, client model exporter, mock server and Scalar UI docs server for 4D.',
     category: 'Component',
-    tags: ['openapi'],
-    language: 'Python',
+    tags: ['openapi', 'rest', 'scalar'],
+    language: 'Go',
   },
   {
     name: '4D Fix Finder',
