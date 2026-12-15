@@ -207,6 +207,14 @@ export const projects: Project[] = [
     language: 'Rust',
   },
   {
+    name: 'Mesh',
+    repo: github('mesh'),
+    description: 'Render deterministic PNG thumbnails of STL and PLY 3D models from 4D with a bundled Rust CLI.',
+    category: 'Component',
+    tags: ['3d', 'stl', 'ply', 'thumbnail'],
+    language: 'Rust',
+  },
+  {
     name: 'Hash',
     repo: github('hash'),
     description:
