@@ -240,6 +240,15 @@ export const projects: Project[] = [
     language: 'Python',
   },
   {
+    name: 'Text-to-SVG',
+    repo: github('Text-to-SVG'),
+    description:
+      'Convert text in a TrueType/OpenType font to standalone SVG outline paths, shaped with HarfBuzz and FreeType.',
+    category: 'Component',
+    tags: ['svg', 'fonts', 'text'],
+    language: 'C++',
+  },
+  {
     name: '4D Fix Finder',
     repo: 'https://miyako.github.io/bugs/',
     description: 'Check official evidence for 4D fixed bugs by ACI and release.',
