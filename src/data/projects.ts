@@ -368,6 +368,15 @@ export const projects: Project[] = [
     language: 'Go',
   },
   {
+    name: 'PHP',
+    repo: github('php'),
+    description:
+      'Run PHP 8 from 4D as a one-shot CLI, FastCGI server or interactive worker, with signed universal macOS and Windows x64 runtimes.',
+    category: 'Component',
+    tags: ['php', 'fastcgi', 'cli'],
+    language: 'C',
+  },
+  {
     name: '4D Fix Finder',
     repo: 'https://miyako.github.io/bugs/',
     description: 'Check official evidence for 4D fixed bugs by ACI and release.',
