@@ -264,6 +264,8 @@ export const projects: Project[] = [
     category: 'Component',
     tags: ['hl7', 'mllp', 'healthcare'],
     language: 'Go',
+  },
+  {
     name: 'Spooler Monitor',
     repo: github('spooler-monitor'),
     description:
@@ -271,6 +273,15 @@ export const projects: Project[] = [
     category: 'Component',
     tags: ['printing', 'spooler', 'cups'],
     language: 'C++',
+  },
+  {
+    name: 'ldap',
+    repo: github('ldap'),
+    description:
+      '4D component for LDAP and Active Directory, with drop-in replacements for the built-in LDAP commands (backed by miyako/ldap-cli)',
+    category: 'Component',
+    tags: ['ldap'],
+    language: 'Python',
   },
   {
     name: '4D Fix Finder',
