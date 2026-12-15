@@ -300,7 +300,7 @@ export const projects: Project[] = [
     language: 'C++',
   },
   {
-    name: 'ldap',
+    name: 'LDAP',
     repo: github('ldap'),
     description:
       '4D component for LDAP and Active Directory, with drop-in replacements for the built-in LDAP commands (backed by miyako/ldap-cli)',
