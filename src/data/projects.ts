@@ -257,6 +257,15 @@ export const projects: Project[] = [
     language: '4D',
   },
   {
+    name: 'MLLP',
+    repo: github('MLLP'),
+    description:
+      'MLLP client and server for exchanging HL7 v2 messages over TCP/TLS, powered by a bundled Go executable with an NDJSON host protocol.',
+    category: 'Component',
+    tags: ['hl7', 'mllp', 'healthcare'],
+    language: 'Go',
+  },
+  {
     name: '4D Fix Finder',
     repo: 'https://miyako.github.io/bugs/',
     description: 'Check official evidence for 4D fixed bugs by ACI and release.',
