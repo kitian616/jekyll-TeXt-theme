@@ -351,6 +351,14 @@ export const projects: Project[] = [
     language: 'C++',
   },
   {
+    name: 'Quickdraw',
+    repo: github('quickdraw'),
+    description: '4D component wrapping quickdraw-cli release assets',
+    category: 'Component',
+    tags: ['quickdraw'],
+    language: 'Python',
+  },
+  {
     name: '4D Fix Finder',
     repo: 'https://miyako.github.io/bugs/',
     description: 'Check official evidence for 4D fixed bugs by ACI and release.',
