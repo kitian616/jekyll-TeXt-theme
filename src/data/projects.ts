@@ -385,6 +385,15 @@ export const projects: Project[] = [
     language: 'C',
   },
   {
+    name: 'WebP',
+    repo: github('webp'),
+    description:
+      'Convert images to and from WebP from 4D (WebP, PNG, JPEG, GIF, TIFF, BMP), keeping frames, pages, alpha and metadata, with a bundled signed Rust CLI.',
+    category: 'Component',
+    tags: ['webp', 'image', 'conversion'],
+    language: 'Rust',
+  },
+  {
     name: '4D Fix Finder',
     repo: 'https://miyako.github.io/bugs/',
     description: 'Check official evidence for 4D fixed bugs by ACI and release.',
