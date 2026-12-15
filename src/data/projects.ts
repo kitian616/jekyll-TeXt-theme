@@ -229,7 +229,7 @@ export const projects: Project[] = [
     description: 'CardDAV contact integration for 4D, powered by a bundled Go executable',
     category: 'Component',
     tags: ['carddav'],
-    language: 'Python',
+    language: 'Go',
   },
   {
     name: 'DraftEmail',
