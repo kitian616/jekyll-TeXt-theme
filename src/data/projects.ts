@@ -284,7 +284,7 @@ export const projects: Project[] = [
     language: 'Python',
   },
   {
-    name: 'Openid',
+    name: 'OpenID',
     repo: github('openid'),
     description:
       '4D component wrapping oidc-cli for asynchronous desktop OpenID Connect authentication',
