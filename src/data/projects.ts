@@ -233,14 +233,6 @@ export const projects: Project[] = [
     language: 'C',
   },
   {
-    name: 'UUID',
-    repo: github('UUID'),
-    description: 'UUID with Go',
-    category: 'Component',
-    tags: ['4d-class'],
-    language: '4D',
-  },
-  {
     name: 'CardDAV',
     repo: github('CardDAV'),
     description: 'CardDAV contact integration for 4D, powered by a bundled Go executable',
@@ -280,14 +272,6 @@ export const projects: Project[] = [
     category: 'Component',
     tags: ['svg', 'fonts', 'text'],
     language: 'C++',
-  },
-  {
-    name: 'TCP',
-    repo: github('tcp'),
-    description: 'Find which process is listening on a TCP port, with its PID, on macOS and Windows; wraps procs and netstat.',
-    category: 'Component',
-    tags: ['tcp', 'port', 'process'],
-    language: '4D',
   },
   {
     name: 'MLLP',
