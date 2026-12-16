@@ -1,4 +1,4 @@
-export const categories = ['Plugin', 'Component', 'Webapp'] as const;
+export const categories = ['Plugin', 'Component', 'Webapp', 'Extension'] as const;
 
 export type Category = (typeof categories)[number];
 

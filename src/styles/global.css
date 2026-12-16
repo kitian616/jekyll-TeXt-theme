@@ -37,6 +37,8 @@
   --badge-component-text: #047857;
   --badge-webapp-bg: #ecfeff;
   --badge-webapp-text: #0e7490;
+  --badge-extension-bg: #f5f3ff;
+  --badge-extension-text: #6d28d9;
 
   --code-bg: #f6f8fa;
   --code-border: #d8dee4;
@@ -86,6 +88,8 @@
   --badge-component-text: #6ee7b7;
   --badge-webapp-bg: rgba(34, 211, 238, 0.14);
   --badge-webapp-text: #67e8f9;
+  --badge-extension-bg: rgba(167, 139, 250, 0.14);
+  --badge-extension-text: #c4b5fd;
 
   --code-bg: #0d1117;
   --code-border: #30363d;
@@ -136,6 +140,8 @@
     --badge-component-text: #6ee7b7;
     --badge-webapp-bg: rgba(34, 211, 238, 0.14);
     --badge-webapp-text: #67e8f9;
+    --badge-extension-bg: rgba(167, 139, 250, 0.14);
+    --badge-extension-text: #c4b5fd;
 
     --code-bg: #0d1117;
     --code-border: #30363d;
@@ -605,6 +611,11 @@ h2 {
 .badge[data-category="Webapp"] {
   --badge-bg: var(--badge-webapp-bg);
   --badge-text: var(--badge-webapp-text);
+}
+
+.badge[data-category="Extension"] {
+  --badge-bg: var(--badge-extension-bg);
+  --badge-text: var(--badge-extension-text);
 }
 
 .badge-featured {
