@@ -498,7 +498,7 @@ export const projects: Project[] = [
     tags: ['syntax', 'highlighting', 'vscode'],
   },
   {
-    name: '4D.tmbundle',
+    name: '4D for TextMate 2',
     repo: github('4D.tmbundle'),
     description: 'TextMate 2 bundle with 4D syntax highlighting for .4dm files.',
     category: 'Extension',
