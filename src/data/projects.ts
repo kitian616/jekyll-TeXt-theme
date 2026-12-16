@@ -402,6 +402,15 @@ export const projects: Project[] = [
     language: 'Rust',
   },
   {
+    name: 'Transcribepsy2',
+    repo: github('Transcribepsy2'),
+    description:
+      'On-device, continuous speech-to-text for 4D via a bundled transcribepsy2-cli (Parakeet/GGUF), streaming transcript events as NDJSON.',
+    category: 'Component',
+    tags: ['speech', 'transcription', 'stt'],
+    language: 'C++',
+  },
+  {
     name: '4D Fix Finder',
     repo: 'https://miyako.github.io/bugs/',
     description: 'Check official evidence for 4D fixed bugs by ACI and release.',
