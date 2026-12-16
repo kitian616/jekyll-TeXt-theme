@@ -334,6 +334,14 @@ export const projects: Project[] = [
     language: 'C++',
   },
   {
+    name: 'Dashboard',
+    repo: github('dashboard'),
+    description: 'Read-only web dashboard for 4D 21 LTS applications, powered by a Go CLI',
+    category: 'Component',
+    tags: ['dashboard'],
+    language: 'Python',
+  },
+  {
     name: 'OpenAPI',
     repo: github('OpenAPI'),
     description:
