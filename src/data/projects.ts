@@ -404,6 +404,179 @@ export const projects: Project[] = [
     language: 'Rust',
   },
   {
+    name: 'PDFDistill pdfcpu',
+    repo: github('pdfdistill-pdfcpu'),
+    description:
+      'Reduce bloated PDFs (e.g. Microsoft Print to PDF) with a bundled Go/pdfcpu helper.',
+    category: 'Component',
+    tags: ['pdf', 'compression'],
+    language: 'Go',
+  },
+  {
+    name: 'PDFDistill qpdf',
+    repo: github('pdfdistill-qpdf'),
+    description:
+      'Reduce bloated PDFs (e.g. Microsoft Print to PDF) with a bundled C++/qpdf helper.',
+    category: 'Component',
+    tags: ['pdf', 'compression'],
+    language: 'C++',
+  },
+  {
+    name: 'PDFDistill lopdf',
+    repo: github('pdfdistill-lopdf'),
+    description:
+      'Reduce bloated PDFs (e.g. Microsoft Print to PDF) with a bundled Rust/lopdf helper.',
+    category: 'Component',
+    tags: ['pdf', 'compression'],
+    language: 'Rust',
+  },
+  {
+    name: 'CTranslate2',
+    repo: github('CTranslate2'),
+    description:
+      'Run Transformer models (language, speech-to-text, translation) from 4D via a CTranslate2 server CLI and class-based API.',
+    category: 'Component',
+    tags: ['ai', 'transformers', 'inference'],
+    language: 'C++',
+  },
+  {
+    name: 'ONNX GenAI',
+    repo: github('onnx-genai'),
+    description:
+      'Optimised ONNX Runtime GenAI inference for generative models and LLMs from 4D via a server CLI and class-based API.',
+    category: 'Component',
+    tags: ['ai', 'onnx', 'llm'],
+    language: 'C++',
+  },
+  {
+    name: 'Fulgur',
+    repo: github('fulgur'),
+    description:
+      'Rust HTML-to-PDF engine inspired by wkhtmltopdf for fast, safe document generation.',
+    category: 'Component',
+    tags: ['pdf', 'html', 'conversion'],
+    language: 'Rust',
+  },
+  {
+    name: 'curl CLI',
+    repo: github('curl'),
+    description:
+      'Transfer data over HTTP, HTTPS, FTP, SFTP and more from 4D via a class-based API wrapping the curl CLI.',
+    category: 'Component',
+    tags: ['http', 'network', 'cli'],
+    language: 'C',
+  },
+  {
+    name: 'wavplay',
+    repo: github('wavplay'),
+    description:
+      'Play WAV files from 4D Blob, 4D.Blob or File objects with an end-of-playback callback.',
+    category: 'Component',
+    tags: ['audio', 'wav', 'playback'],
+  },
+  {
+    name: 'ppt-rs',
+    repo: github('ppt-rs'),
+    description:
+      'Generate PowerPoint presentations from 4D via a class-based API wrapping the ppt-rs Rust CLI.',
+    category: 'Component',
+    tags: ['powerpoint', 'documents', 'cli'],
+    language: 'Rust',
+  },
+  {
+    name: 'xls-rs',
+    repo: github('xls-rs'),
+    description:
+      'Read, write, convert and transform spreadsheet files from 4D via a class-based API wrapping the xls-rs Rust CLI.',
+    category: 'Component',
+    tags: ['spreadsheet', 'excel', 'cli'],
+    language: 'Rust',
+  },
+  {
+    name: 'Uzu',
+    repo: github('uzu'),
+    description:
+      'High-performance local inference engine for AI models with zero latency and full data privacy.',
+    category: 'Component',
+    tags: ['ai', 'inference', 'local'],
+    language: 'Python',
+  },
+  {
+    name: 'oxibonsai',
+    repo: github('oxibonsai'),
+    description: 'Pure Rust inference engine for PrismML’s Bonsai family of models.',
+    category: 'Component',
+    tags: ['ai', 'inference', 'rust'],
+    language: 'Rust',
+  },
+  {
+    name: 'Ollama',
+    repo: github('ollama'),
+    description: 'Run Ollama models locally from 4D through a bundled native runtime.',
+    category: 'Component',
+    tags: ['ai', 'llm', 'inference'],
+    language: 'Go',
+  },
+  {
+    name: 'ai00',
+    repo: github('ai00'),
+    description: 'Run RWKV-family models locally from 4D through a bundled native server.',
+    category: 'Component',
+    tags: ['ai', 'llm', 'inference'],
+    language: 'C++',
+  },
+  {
+    name: 'Crane',
+    repo: github('crane'),
+    description:
+      'Local inference engine for running models directly in 4D via a bundled native CLI.',
+    category: 'Component',
+    tags: ['ai', 'inference', 'local'],
+    language: 'C',
+  },
+  {
+    name: 'llamafile',
+    repo: github('llamafile'),
+    description: 'Run llamafile single-file LLM executables locally from 4D.',
+    category: 'Component',
+    tags: ['ai', 'llm', 'inference'],
+    language: 'C',
+  },
+  {
+    name: 'LocalAI',
+    repo: github('LocalAI'),
+    description: 'Run LocalAI models locally from 4D through a bundled native runtime.',
+    category: 'Component',
+    tags: ['ai', 'llm', 'inference'],
+    language: 'Go',
+  },
+  {
+    name: 'Stable Diffusion',
+    repo: github('stable-diffusion'),
+    description:
+      'Generate images with Stable Diffusion locally from 4D through bundled sd-server/sd-cli binaries.',
+    category: 'Component',
+    tags: ['ai', 'image-generation', 'diffusion'],
+    language: 'C++',
+  },
+  {
+    name: 'mistral.rs',
+    repo: github('mistral-rs'),
+    description: 'Run Mistral-family models locally from 4D via the mistral.rs engine.',
+    category: 'Component',
+    tags: ['ai', 'llm', 'inference'],
+    language: 'Rust',
+  },
+  {
+    name: 'LlamaEdge',
+    repo: github('LlamaEdge'),
+    description:
+      'Run LlamaEdge/WebAssembly LLM inference locally from 4D via bundled wasmedge binaries.',
+    category: 'Component',
+    tags: ['ai', 'llm', 'wasm'],
+    language: 'C++',
+  },
+  {
     name: '4D Fix Finder',
     repo: 'https://miyako.github.io/bugs/',
     description: 'Check official evidence for 4D fixed bugs by ACI and release.',
