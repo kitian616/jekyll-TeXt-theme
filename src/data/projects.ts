@@ -480,6 +480,39 @@ export const projects: Project[] = [
     tags: ['pdf', 'printer', 'windows'],
     language: 'PowerShell',
   },
+  {
+    name: '4D for Zed',
+    repo: github('language-4dm-zed'),
+    description:
+      '4D language support for Zed: tree-sitter highlighting and LSP via tool4d.',
+    category: 'Extension',
+    tags: ['syntax', 'highlighting', 'zed', 'lsp'],
+    language: 'Rust',
+  },
+  {
+    name: '4D for VS Code',
+    repo: github('language-4dm-vscode'),
+    description:
+      'VS Code syntax highlighting extension for 4D (.4dm/.c4d), based on 4D.tmbundle.',
+    category: 'Extension',
+    tags: ['syntax', 'highlighting', 'vscode'],
+  },
+  {
+    name: '4D.tmbundle',
+    repo: github('4D.tmbundle'),
+    description: 'TextMate 2 bundle with 4D syntax highlighting for .4dm files.',
+    category: 'Extension',
+    tags: ['syntax', 'highlighting', 'textmate'],
+  },
+  {
+    name: '4D for Nova',
+    repo: github('language-4dm-nova'),
+    description:
+      '4D syntax highlighting, structure folding and symbols for Nova, built on tree-sitter-fourd.',
+    category: 'Extension',
+    tags: ['syntax', 'highlighting', 'nova'],
+    language: 'Rust',
+  },
 ];
 
 export const projectCountByCategory = Object.fromEntries(
