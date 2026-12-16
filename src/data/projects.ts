@@ -411,6 +411,15 @@ export const projects: Project[] = [
     language: 'C++',
   },
   {
+    name: 'Phonon',
+    repo: github('Phonon'),
+    description:
+      'Local text-to-speech for 4D with a bundled Rust phonon-tts executable (Phonon 31m English, ptts runtime); writes WAV and plays on a chosen output device.',
+    category: 'Component',
+    tags: ['speech', 'tts', 'audio'],
+    language: 'Rust',
+  },
+  {
     name: '4D Fix Finder',
     repo: 'https://miyako.github.io/bugs/',
     description: 'Check official evidence for 4D fixed bugs by ACI and release.',
