@@ -453,6 +453,15 @@ export const projects: Project[] = [
     category: 'Webapp',
     tags: ['write-pro', 'editor'],
   },
+  {
+    name: '4D PDF Printer',
+    repo: github('4d-pdf-printer'),
+    description:
+      'Windows PDF virtual printer feasibility study with isolated libgxps/Cairo conversion for 4D.',
+    category: 'Extension',
+    tags: ['pdf', 'printer', 'windows'],
+    language: 'PowerShell',
+  },
 ];
 
 export const projectCountByCategory = Object.fromEntries(
