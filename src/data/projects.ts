@@ -207,6 +207,14 @@ export const projects: Project[] = [
     language: 'Rust',
   },
   {
+    name: 'Mesh',
+    repo: github('mesh'),
+    description: 'Render deterministic PNG thumbnails of STL and PLY 3D models from 4D with a bundled Rust CLI.',
+    category: 'Component',
+    tags: ['3d', 'stl', 'ply', 'thumbnail'],
+    language: 'Rust',
+  },
+  {
     name: 'Hash',
     repo: github('hash'),
     description:
@@ -241,7 +249,7 @@ export const projects: Project[] = [
     language: 'Go',
   },
   {
-    name: 'DraftEmail',
+    name: 'Draft Email',
     repo: github('DraftEmail'),
     description: 'Interactive plain-text email composition with attachments using Apple Mail and Windows Simple MAPI',
     category: 'Component',
@@ -249,7 +257,23 @@ export const projects: Project[] = [
     language: 'Python',
   },
   {
-    name: 'Text-to-SVG',
+    name: 'CMYK',
+    repo: github('CMYK'),
+    description: 'ICC-managed RGB/CMYK image conversion for JPEG, PNG and TIFF with Little CMS, powered by a bundled C++ executable',
+    category: 'Component',
+    tags: ['image', 'color', 'icc', 'cmyk'],
+    language: 'C++',
+  },
+  {
+    name: 'Date Time',
+    repo: github('DateTime'),
+    description: 'Strict RFC 3339 instant to IANA time zone conversion, single or batched, powered by a bundled C++ executable with statically linked ICU',
+    category: 'Component',
+    tags: ['date', 'time', 'timezone', 'icu'],
+    language: 'C++',
+  },
+  {
+    name: 'Text to SVG',
     repo: github('Text-to-SVG'),
     description:
       'Convert text in a TrueType/OpenType font to standalone SVG outline paths, shaped with HarfBuzz and FreeType.',
@@ -284,7 +308,7 @@ export const projects: Project[] = [
     language: 'C++',
   },
   {
-    name: 'ldap',
+    name: 'LDAP',
     repo: github('ldap'),
     description:
       '4D component for LDAP and Active Directory, with drop-in replacements for the built-in LDAP commands (backed by miyako/ldap-cli)',
@@ -302,7 +326,7 @@ export const projects: Project[] = [
     language: 'Python',
   },
   {
-    name: 'SerialPort',
+    name: 'Serial Port',
     repo: github('SerialPort'),
     description: 'Asynchronous multi-port serial communication for 4D using a CLI-backed component',
     category: 'Component',
@@ -316,6 +340,66 @@ export const projects: Project[] = [
     category: 'Component',
     tags: ['dashboard'],
     language: 'Python',
+  },
+  {
+    name: 'OpenAPI',
+    repo: github('OpenAPI'),
+    description:
+      'OpenAPI 3.1 generator, validator, client model exporter, mock server and Scalar UI docs server for 4D.',
+    category: 'Component',
+    tags: ['openapi', 'rest', 'scalar'],
+    language: 'Go',
+  },
+  {
+    name: 'Overlay',
+    repo: github('Overlay'),
+    description: 'Native transparent image overlays for 4D on macOS and Windows',
+    category: 'Component',
+    tags: ['overlay'],
+    language: 'C++',
+  },
+  {
+    name: 'Display Scale',
+    repo: github('DisplayScale'),
+    description: 'Read the effective per-monitor display scaling on Windows and macOS from 4D, via a bundled C++ CLI.',
+    category: 'Component',
+    tags: ['display', 'dpi', 'scaling'],
+    language: 'C++',
+  },
+  {
+    name: 'Quickdraw',
+    repo: github('quickdraw'),
+    description: '4D component wrapping quickdraw-cli release assets',
+    category: 'Component',
+    tags: ['quickdraw'],
+    language: 'Python',
+  },
+  {
+    name: 'Tabularis 4D',
+    repo: github('tabularis-4d'),
+    description:
+      'Tabularis database driver for 4D, with a component that serves the catalog, browsing and row editing through ORDA alongside the 4D SQL server.',
+    category: 'Component',
+    tags: ['database', 'sql', 'orda'],
+    language: 'Go',
+  },
+  {
+    name: 'PHP',
+    repo: github('php'),
+    description:
+      'Run PHP 8 from 4D as a one-shot CLI, FastCGI server or interactive worker, with signed universal macOS and Windows x64 runtimes.',
+    category: 'Component',
+    tags: ['php', 'fastcgi', 'cli'],
+    language: 'C',
+  },
+  {
+    name: 'WebP',
+    repo: github('webp'),
+    description:
+      'Convert images to and from WebP from 4D (WebP, PNG, JPEG, GIF, TIFF, BMP), keeping frames, pages, alpha and metadata, with a bundled signed Rust CLI.',
+    category: 'Component',
+    tags: ['webp', 'image', 'conversion'],
+    language: 'Rust',
   },
   {
     name: '4D Fix Finder',
