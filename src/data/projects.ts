@@ -577,6 +577,24 @@ export const projects: Project[] = [
     language: 'C++',
   },
   {
+    name: 'Unlimited SVG',
+    repo: github('Unlimited-SVG'),
+    description:
+      'Turn PNG, JPEG and WebP images into complete, editable SVG documents with Baidu’s Unlimited-SVG model, powered by a bundled llama.cpp multimodal CLI.',
+    category: 'Component',
+    tags: ['svg', 'image', 'ai'],
+    language: 'C++',
+  },
+  {
+    name: 'PDF Printer Control',
+    repo: github('4d-pdf-printer-control'),
+    description:
+      'Print PDFs from 4D with 4D’s Generic PDF driver on macOS and the Generic Print to PDF (Silent) virtual printer on Windows, via a bundled Rust helper.',
+    category: 'Component',
+    tags: ['pdf', 'printing', 'printer'],
+    language: 'Rust',
+  },
+  {
     name: '4D Fix Finder',
     repo: 'https://miyako.github.io/bugs/',
     description: 'Check official evidence for 4D fixed bugs by ACI and release.',
