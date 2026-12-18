@@ -458,7 +458,7 @@ export const projects: Project[] = [
     language: 'Rust',
   },
   {
-    name: 'curl CLI',
+    name: 'cURL',
     repo: github('curl'),
     description:
       'Transfer data over HTTP, HTTPS, FTP, SFTP and more from 4D via a class-based API wrapping the curl CLI.',
