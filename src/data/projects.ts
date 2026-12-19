@@ -413,6 +413,15 @@ export const projects: Project[] = [
     language: 'Rust',
   },
   {
+    name: 'MOSS TTS',
+    repo: github('MOSS-TTS'),
+    description:
+      'Local multilingual text-to-speech for 4D with the MOSS-TTS-Nano-100M ONNX models, 18 built-in voices and enrolled voice profiles, via a bundled Rust CLI.',
+    category: 'Component',
+    tags: ['speech', 'tts', 'audio'],
+    language: 'Rust',
+  },
+  {
     name: 'PDFDistill pdfcpu',
     repo: github('pdfdistill-pdfcpu'),
     description:
