@@ -404,6 +404,15 @@ export const projects: Project[] = [
     language: 'Rust',
   },
   {
+    name: 'Chatterbox',
+    repo: github('Chatterbox'),
+    description:
+      'English text-to-speech for 4D with Chatterbox Turbo and zero-shot voice cloning from a short reference recording, via a bundled Rust executable.',
+    category: 'Component',
+    tags: ['speech', 'tts', 'cloning'],
+    language: 'Rust',
+  },
+  {
     name: 'PDFDistill pdfcpu',
     repo: github('pdfdistill-pdfcpu'),
     description:
