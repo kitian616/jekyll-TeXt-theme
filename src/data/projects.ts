@@ -604,6 +604,15 @@ export const projects: Project[] = [
     language: 'Rust',
   },
   {
+    name: 'Pocket TTS',
+    repo: github('Pocket-TTS'),
+    description:
+      'Local, multilingual text-to-speech for 4D with Kyutai’s Pocket TTS runtime as a bundled executable: write WAV files, play through the native audio device, and clone voices.',
+    category: 'Component',
+    tags: ['speech', 'tts', 'audio'],
+    language: 'Rust',
+  },
+  {
     name: '4D Fix Finder',
     repo: 'https://miyako.github.io/bugs/',
     description: 'Check official evidence for 4D fixed bugs by ACI and release.',
