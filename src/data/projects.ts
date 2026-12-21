@@ -174,6 +174,15 @@ export const projects: Project[] = [
     language: 'C++',
   },
   {
+    name: '4D Chart',
+    repo: github('4d-plugin-4D-Chart'),
+    description:
+      'Cross-platform replacement for the classic 4D Chart plugin: all 115 CT commands and 14 chart types, with Skia rendering and offscreen export to PNG, JPEG, PDF and SVG.',
+    category: 'Plugin',
+    tags: ['chart', 'skia', 'pdf'],
+    language: 'C++',
+  },
+  {
     name: '4D for OCI',
     repo: github('4d-plugin-4D-for-OCI'),
     description: '4D for OCI clone',
